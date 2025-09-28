@@ -1,0 +1,75 @@
+/*
+styles.css
+Purpose: All styling for the app, organized by component.
+No inline styles in HTML. Use class names for targeting.
+*/
+
+/* GENERAL */
+body {
+  background-color: #f7f8fa;
+}
+h2, h3 {
+  color: #2c3e50;
+}
+.btn-group .btn {
+  min-width: 120px;
+}
+
+/* NAVBAR */
+.navbar {
+  border-bottom: 2px solid #007bff;
+}
+
+/* LEVEL SELECTION */
+#level-selection {
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(44,62,80,0.05);
+  padding: 24px;
+}
+
+/* QUIZ SECTION */
+#quiz-section {
+  background: #eaf3fc;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(44,62,80,0.07);
+  padding: 24px;
+}
+#blank-options button {
+  margin: 0 8px 8px 0;
+}
+#multiple-choice .choice {
+  display: inline-block;
+  margin: 8px 8px 0 0;
+  padding: 8px 16px;
+  background: #fff;
+  border: 1px solid #007bff;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#multiple-choice .choice:hover,
+#multiple-choice .choice.selected {
+  background: #cce5ff;
+}
+#multiple-choice .definition {
+  display: block;
+  font-size: 0.95em;
+  color: #555;
+  background: #f8f9fa;
+  padding: 6px 10px;
+  border-left: 3px solid #007bff;
+  margin-top: 2px;
+}
+
+/* SCORECARD SECTION */
+#scorecard-section {
+  background: #fffbe6;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(44,62,80,0.07);
+  padding: 24px;
+}
+#score-details {
+  font-size: 1.1em;
+  margin-bottom: 12px;
+}
